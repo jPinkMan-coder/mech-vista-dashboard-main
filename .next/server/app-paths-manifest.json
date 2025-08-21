@@ -1,7 +1,12 @@
 {
-  "/robot/[robotId]/page": "app/robot/[robotId]/page.js",
-  "/robots/[robotId]/page": "app/robots/[robotId]/page.js",
-  "/history/page": "app/history/page.js",
   "/robots/page": "app/robots/page.js",
-  "/batches/page": "app/batches/page.js"
+  "/customers/page": "app/customers/page.js",
+  "/customers/[customerId]/page": "app/customers/[customerId]/page.js",
+  "/robot/[robotId]/page": "app/robot/[robotId]/page.js",
+  "/vitals/page": "app/vitals/page.js",
+  "/performance/page": "app/performance/page.js",
+  "/history/page": "app/history/page.js",
+  "/page": "app/page.js",
+  "/repository/page": "app/repository/page.js",
+  "/robots/[robotId]/page": "app/robots/[robotId]/page.js"
 }
