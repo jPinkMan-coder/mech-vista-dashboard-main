@@ -1,0 +1,7 @@
+{
+  "/robot/[robotId]/page": "app/robot/[robotId]/page.js",
+  "/robots/[robotId]/page": "app/robots/[robotId]/page.js",
+  "/history/page": "app/history/page.js",
+  "/robots/page": "app/robots/page.js",
+  "/batches/page": "app/batches/page.js"
+}
